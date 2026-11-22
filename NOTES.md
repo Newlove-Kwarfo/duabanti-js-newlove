@@ -2,21 +2,20 @@
 
 This file contains notes on all assignments namely what was built, problems encounter and AI usage for each assignment.
 
-## Week06-Mini project 1 - Expense Tracker
+## Week07-classes
 
 ### What I built
 
-A simple command-line tool for tracking daily spending in cedis.
+A file with a class describing books and a child class describing ebooks, they both posses functions that allow printing a summary of the book details and reading progress as well as updating current page
 
 ### What got me stuck
 
-Getting the per-category totals right took me a while because I couldn't rememebr the syntax and thee meaning of its parameters. So I had to go back to that lession to revise for a bit.
-
-Figuring out how to catch empty argument errors fro the formatExpenses function was quite a sstruggle because to my dismay .length didn't work for objects. So i had to search and the syntax I found cuaght empty arguments but not non-empty ones. So in the end I consulted AI to figure out what was goin on. I understand it now
+The only difficulties were debuggin erros such as handling errors of when some arguments are left unfilled.
 
 ### Did I use AI, and how?
 
-AI was ONLY used in figuring out and understanding how to catch empty argument errors in the formatExpenses function.
+I did not use AI in any way or form DURING this assignment or the quiz.
+I only did about two google searches about forgotten syntax. That's all.
 
 ## Week02-converter
 
@@ -76,3 +75,19 @@ I encountered in understanding the content for this week and retaining the synta
 ### Did I use AI, and how?
 
 I did not use AI in any way or form DURING this assignment or the quiz.
+
+## Week06-Mini project 1 - Expense Tracker
+
+### What I built
+
+A simple command-line tool for tracking daily spending in cedis.
+
+### What got me stuck
+
+Getting the per-category totals right took me a while because I couldn't rememebr the syntax and thee meaning of its parameters. So I had to go back to that lession to revise for a bit.
+
+Figuring out how to catch empty argument errors fro the formatExpenses function was quite a sstruggle because to my dismay .length didn't work for objects. So i had to search and the syntax I found cuaght empty arguments but not non-empty ones. So in the end I consulted AI to figure out what was goin on. I understand it now
+
+### Did I use AI, and how?
+
+AI was ONLY used in figuring out and understanding how to catch empty argument errors in the formatExpenses function.
