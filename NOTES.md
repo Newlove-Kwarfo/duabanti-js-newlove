@@ -2,20 +2,17 @@
 
 This file contains notes on all assignments namely what was built, problems encounter and AI usage for each assignment.
 
-## Week07-classes
+## Week08-bugs
 
-### What I built
-
-A file with a class describing books and a child class describing ebooks, they both posses functions that allow printing a summary of the book details and reading progress as well as updating current page
-
-### What got me stuck
-
-The only difficulties were debuggin erros such as handling errors of when some arguments are left unfilled.
-
-### Did I use AI, and how?
-
-I did not use AI in any way or form DURING this assignment or the quiz.
-I only did about two google searches about forgotten syntax. That's all.
+| Bug | Symptom                                                                           | Line | Cause (Why it happened)                                                                                                                                                                                                           | How it was fixed                                                                                                                                                                                                                                                                                                            | How it could have been prevented                                                                                                                          |
+| --- | --------------------------------------------------------------------------------- | ---- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1   | `TypeError: Cannot read properties of undefined`                                  | 68   | One of the items in `students` had no `name` and line 75, which calls the `shout()` function, returns `undefined` for `student.name` at some point so the `.toUpperCase()` in `shout()` tries to read something that is undefined | By using the `?.` operator instead of the `.` operator in `shout()` so it still works even if name is undefined.                                                                                                                                                                                                            | By using the `?.` operator from the very start, after testing the posibility of an item lacking a `name` property                                         |
+| 2   | `TypeError: Assignment to Constant Variable`                                      | 82   | `count` in line 81 was made a constant variable but in line 82 it is being reassigned                                                                                                                                             | By changing `const` in line 81 to `let`                                                                                                                                                                                                                                                                                     | By using `let` from the very start knowing I had intention to upgrade `count` later                                                                       |
+| 3   | The average for each student was `NaN`                                            | 42   | In the `average(scores)` function, the condition for where the increment of `i` in the the for loop should end was one more than necessary because `<=` was used instead of `<`                                                   | By changing the `<=` to `<`                                                                                                                                                                                                                                                                                                 | By using `<` instead of `<=` or using `scores.length-1` if `<=` was still to be maintained to ensure we don't go beyond number of scores for each student |
+| 4   | Students with no scores get `NaN` as their average instead of 0                   | 49   | An empty `scores` array results in a total of `0` but `0 / scores.length` results in `NaN` and there was no block of code to handle this                                                                                          | `if (total === 0) return 0;` was put right before `return total / scores.length;` to handle the case of an total=0                                                                                                                                                                                                          | By putting in some lines of code like `return total / scores.length;` to handle the case of total being equal to 0                                        |
+| 5   | One student (Esi) had `undefined` displayed instead of their grade                | 53   | Nothing was returned for the range of scores >= 80, `("A")` was just evaluated and discarded                                                                                                                                      | By replacing `("A")` with `return "A";`                                                                                                                                                                                                                                                                                     | By making sure to always returning values for each case in a function of this nature                                                                      |
+| 6   | Line 91 still displayed `true` no matter what value was passed into `hasPassed()` | 64   | On line 64 `PASS_MARK` is assigne to `score` instead of being compared to it                                                                                                                                                      | By changing the operator from an assignment operator `=` to `===`                                                                                                                                                                                                                                                           | By making sure that I'm always using a comparative operator inside the condition of an if statement                                                       |
+| 7   | The input bonus concatenates with the score instead of adding to it as required   | 30   | There doesn't exist a block of code to handle cleaning or screening input from the user before storing it or using it                                                                                                             | A function `parseTypedBonus` was created to check if the input was empty or if the value inputed was not a number. If the latter, it throws an error which is caught by the `try... catch` that was added to the `addBonus` function. The value for `score` put into `addBonus` is what is returned if the input in invalid | By using a `throw` error and a `try..catch` after testing string input and empty inputs to handle such cases                                              |
 
 ## Week02-converter
 
@@ -91,3 +88,18 @@ Figuring out how to catch empty argument errors fro the formatExpenses function 
 ### Did I use AI, and how?
 
 AI was ONLY used in figuring out and understanding how to catch empty argument errors in the formatExpenses function.
+
+## Week07-classes
+
+### What I built
+
+A file with a class describing books and a child class describing ebooks, they both posses functions that allow printing a summary of the book details and reading progress as well as updating current page
+
+### What got me stuck
+
+The only difficulties were debuggin erros such as handling errors of when some arguments are left unfilled.
+
+### Did I use AI, and how?
+
+I did not use AI in any way or form DURING this assignment or the quiz.
+I only did about two google searches about forgotten syntax. That's all.
