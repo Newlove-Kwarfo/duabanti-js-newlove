@@ -4,6 +4,18 @@ This file contains notes on all assignments namely what was built, problems enco
 
 ## Week08-bugs
 
+### What I built
+
+Didn't build anything this week. Just did debugging of a given file week08-broken and recorded the process in the table below
+
+### What got me stuck
+
+I encountered no difficulties in the prgramming process. Using the debuggin tool in vs code helped me a lot in figuring out where the problem was happening
+
+### Did I use AI, and how?
+
+I did not use AI in any way or form for this assignment.
+
 | Bug | Symptom                                                                           | Line | Cause (Why it happened)                                                                                                                                                                                                           | How it was fixed                                                                                                                                                                                                                                                                                                            | How it could have been prevented                                                                                                                          |
 | --- | --------------------------------------------------------------------------------- | ---- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 1   | `TypeError: Cannot read properties of undefined`                                  | 68   | One of the items in `students` had no `name` and line 75, which calls the `shout()` function, returns `undefined` for `student.name` at some point so the `.toUpperCase()` in `shout()` tries to read something that is undefined | By using the `?.` operator instead of the `.` operator in `shout()` so it still works even if name is undefined.                                                                                                                                                                                                            | By using the `?.` operator from the very start, after testing the posibility of an item lacking a `name` property                                         |
