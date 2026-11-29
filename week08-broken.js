@@ -99,13 +99,20 @@ function report(list) {
   const lines = [];
   for (const student of list) {
     const avg = average(student.scores);
-    lines.push(`${shout(student.name)}: ${avg} (${getGrade(avg)})`);
+    try {
+      lines.push(`${shout(student.name)}: ${avg} (${getGrade(avg)})`);
+    } catch(error) {
+      console.error(`Error generating report. `, error.message);
+    } 
   }
   let count = lines.length;
   count = count + " students";
   return lines.join("\n") + "\n" + count;
 }
 
+
+
 console.log(report(students));
 console.log(`Ama with a ${typedBonus} mark bonus:`, addBonus(72, typedBonus));
 console.log("Did 50 pass?", hasPassed(50));
+
