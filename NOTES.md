@@ -2,11 +2,11 @@
 
 This file contains notes on all assignments namely what was built, problems encounter and AI usage for each assignment.
 
-## Week09-async
+## Week10-node
 
 ### What I built
 
-A simple program fetching data from a to-do list API and printing it in terminal
+A simple program fetching data from a `data.json` file and writing a formatted report toe a `report.txt` file
 
 ### What got me stuck
 
@@ -131,3 +131,19 @@ I did not use AI in any way or form for this assignment.
 | 5   | One student (Esi) had `undefined` displayed instead of their grade                | 53   | Nothing was returned for the range of scores >= 80, `("A")` was just evaluated and discarded                                                                                                                                      | By replacing `("A")` with `return "A";`                                                                                                                                                                                                                                                                                     | By making sure to always returning values for each case in a function of this nature                                                                      |
 | 6   | Line 91 still displayed `true` no matter what value was passed into `hasPassed()` | 64   | On line 64 `PASS_MARK` is assigne to `score` instead of being compared to it                                                                                                                                                      | By changing the operator from an assignment operator `=` to `===`                                                                                                                                                                                                                                                           | By making sure that I'm always using a comparative operator inside the condition of an if statement                                                       |
 | 7   | The input bonus concatenates with the score instead of adding to it as required   | 30   | There doesn't exist a block of code to handle cleaning or screening input from the user before storing it or using it                                                                                                             | A function `parseTypedBonus` was created to check if the input was empty or if the value inputed was not a number. If the latter, it throws an error which is caught by the `try... catch` that was added to the `addBonus` function. The value for `score` put into `addBonus` is what is returned if the input in invalid | By using a `throw` error and a `try..catch` after testing string input and empty inputs to handle such cases                                              |
+
+## Week09-async
+
+### What I built
+
+A simple program fetching data from a to-do list API and printing it in terminal
+
+### What got me stuck
+
+I encountered difficulty in understanding the content for this week and retaining the syntax difficulties.
+
+### Did I use AI, and how?
+
+I did not use AI in any way for form DURING the assignment, quiz or even writing this file.
+
+The only time AI was used was during the studying process to get it to generate several practice exercises based on the course content for me to test my understanding PRIOR to taking any of the assessments.

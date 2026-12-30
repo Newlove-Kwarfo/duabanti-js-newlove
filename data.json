@@ -1,0 +1,6 @@
+[
+  { "item": "Notebook", "price": 30 },
+  { "item": "Pen", "price": 5 },
+  { "item": "Pencil", "price": 5 },
+  { "item": "Eraser", "price": 1 }
+]
